@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-dark: #0a0e17;
+  --bg-card: #121826;
+  --bg-input: #1a2030;
+  --primary: #6366f1;
+  --accent: #f43f5e;
+}
+
+body {
+  @apply bg-dark text-slate-200 min-h-screen overflow-x-hidden font-sans;
+}
+
+.text-gradient {
+  @apply bg-gradient-main bg-clip-text text-transparent;
+}
+
+.btn-primary {
+  @apply bg-gradient-main text-white py-4 px-8 rounded-xl font-bold text-lg cursor-pointer transition-all duration-300 shadow-[0_0_20px_rgba(99,102,241,0.3)] hover:-translate-y-0.5 hover:shadow-[0_0_30px_rgba(244,63,94,0.5)] w-full;
+}
